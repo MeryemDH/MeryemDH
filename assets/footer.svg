@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="Merci de ta visite, à très vite">
+  <defs>
+    <linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#8b5cf6" stop-opacity="0"/><stop offset="100%" stop-color="#a855f7"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#ec4899"/><stop offset="100%" stop-color="#ec4899" stop-opacity="0"/></linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#ec4899"/></linearGradient>
+    <style>
+      .f{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+      .s{animation:tw 2.4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+      .s2{animation-delay:1.2s}
+      @keyframes tw{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+    </style>
+  </defs>
+  <rect x="225" y="31" width="180" height="2" rx="1" fill="url(#l)"/>
+  <rect x="795" y="31" width="180" height="2" rx="1" fill="url(#r)"/>
+  <path class="s" d="M425 24l2.2 5.8L433 32l-5.8 2.2L425 40l-2.2-5.8L417 32l5.8-2.2z" fill="#a855f7"/>
+  <path class="s s2" d="M775 24l2.2 5.8L783 32l-5.8 2.2L775 40l-2.2-5.8L767 32l5.8-2.2z" fill="#ec4899"/>
+  <text x="600" y="38" text-anchor="middle" class="f" font-size="17" font-weight="700" fill="url(#t)">Merci de ta visite · à très vite</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="280" viewBox="0 0 590 280" role="img" aria-label="To-Do List">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0d0b1e"/><stop offset="60%" stop-color="#1a1035"/><stop offset="100%" stop-color="#2a0f3a"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#ec4899"/></linearGradient>
+    <linearGradient id="gv" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#a855f7"/><stop offset="100%" stop-color="#ec4899" stop-opacity=".2"/></linearGradient>
+    <radialGradient id="orb"><stop offset="0%" stop-color="#ec4899" stop-opacity=".26"/><stop offset="100%" stop-color="#ec4899" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orb2"><stop offset="0%" stop-color="#8b5cf6" stop-opacity=".3"/><stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+    <clipPath id="c"><rect width="590" height="280" rx="20"/></clipPath>
+    <style>.f{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}.fade{animation:up .8s ease-out backwards}@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}</style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="590" height="280" fill="url(#bg)"/>
+    <rect width="590" height="280" fill="url(#grid)"/>
+    <circle cx="560" cy="0" r="240" fill="url(#orb)"/>
+    <circle cx="0" cy="280" r="260" fill="url(#orb2)"/>
+    <g class="fade">
+      <rect x="28" y="28" width="52" height="52" rx="14" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".5"/><g fill="none" stroke="#f0abfc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="43" y="43" width="22" height="22" rx="6"/><path d="M48.5 54.5l4 4 7.5-8"/></g>
+      <text x="96" y="52" class="f" font-size="23" font-weight="700" fill="#f5f3ff">To-Do List</text>
+      <text x="96" y="74" class="m" font-size="13" fill="#a78bfa">// projet personnel</text>
+      <text x="28" y="126" class="f" font-size="15.5" fill="#c4c0dc">Application de gestion de tâches performante</text><text x="28" y="149" class="f" font-size="15.5" fill="#c4c0dc">et typée de bout en bout.</text>
+      <g transform="translate(28,196)"><rect width="86" height="30" rx="15" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".1"/><circle cx="15" cy="15" r="4.5" fill="#f5f5f5"/><text x="26" y="20" class="f" font-size="13" font-weight="600" fill="#e9e5ff">Next.js</text></g><g transform="translate(122,196)"><rect width="107" height="30" rx="15" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".1"/><circle cx="15" cy="15" r="4.5" fill="#3178C6"/><text x="26" y="20" class="f" font-size="13" font-weight="600" fill="#e9e5ff">TypeScript</text></g><g transform="translate(237,196)"><rect width="100" height="30" rx="15" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".1"/><circle cx="15" cy="15" r="4.5" fill="#a1a1aa"/><text x="26" y="20" class="f" font-size="13" font-weight="600" fill="#e9e5ff">shadcn/ui</text></g><g transform="translate(345,196)"><rect width="107" height="30" rx="15" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".1"/><circle cx="15" cy="15" r="4.5" fill="#6b8cff"/><text x="26" y="20" class="f" font-size="13" font-weight="600" fill="#e9e5ff">PostgreSQL</text></g><g transform="translate(28,234)"><rect width="114" height="30" rx="15" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".1"/><circle cx="15" cy="15" r="4.5" fill="#C5F74F"/><text x="26" y="20" class="f" font-size="13" font-weight="600" fill="#e9e5ff">Drizzle ORM</text></g><g transform="translate(150,234)"><rect width="64" height="30" rx="15" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".1"/><circle cx="15" cy="15" r="4.5" fill="#398CCB"/><text x="26" y="20" class="f" font-size="13" font-weight="600" fill="#e9e5ff">tRPC</text></g>
+      
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="589" height="279" rx="20" fill="none" stroke="#a78bfa" stroke-opacity=".28"/>
+</svg>
